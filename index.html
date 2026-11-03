@@ -3,346 +3,697 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certairis LLC | Federal Procurement & Logistics</title>
+    <title>Certairis LLC | Federal Environmental Consulting, eDNA & Mission-Critical Procurement</title>
+    <meta name="description" content="Certairis LLC (UEI: DBSSBG6DE3F4 | CAGE: 21B29) is an SBA-Certified SDVOSB specializing in environmental consulting, wilderness eDNA sampling, aquatic studies, and mission-critical IT and medical procurement.">
+    <meta name="keywords" content="Certairis LLC, DBSSBG6DE3F4, 21B29, SDVOSB, Environmental Consulting, eDNA, Bull Trout, Fisheries Survey, NAICS 541620, PSC B516, 115310, 541690, 541380, Federal Procurement, Hampton Roads, Norfolk VA">
     <style>
         :root {
-            --primary-color: #0b2240; /* Deep Navy */
-            --secondary-color: #8c7641; /* Muted Gold */
-            --accent-color: #d11a2a; /* Crimson */
-            --text-color: #222222;
-            --bg-color: #f4f6f9;
+            --primary-navy: #0a1e38;
+            --secondary-navy: #122f54;
+            --gold: #a68b4c;
+            --gold-light: #f5efe0;
+            --emerald: #0d9488;
+            --emerald-badge: #10b981;
+            --blue-badge: #2563eb;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --bg-light: #f1f5f9;
             --card-bg: #ffffff;
-            --border-color: #e2e8f0;
+            --border-color: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
         }
 
         body {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
+            color: var(--text-dark);
+            background-color: var(--bg-light);
             margin: 0;
             padding: 0;
         }
 
-        header {
-            background-color: var(--primary-color);
+        /* Top Identifier Bar for Contracting Officers */
+        .top-bar {
+            background-color: #061325;
+            color: #e2e8f0;
+            font-size: 0.85rem;
+            padding: 0.5rem 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .top-bar-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .top-bar-ids span {
+            margin-right: 1.25rem;
+            display: inline-block;
+        }
+
+        .top-bar-ids strong {
+            color: var(--gold);
+        }
+
+        .top-bar-contact a {
             color: #ffffff;
-            padding: 2.5rem 1.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 1rem;
+        }
+
+        .top-bar-contact a:hover {
+            color: var(--gold);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--secondary-navy) 100%);
+            color: #ffffff;
+            padding: 3.5rem 1.5rem 3rem 1.5rem;
             text-align: center;
-            border-bottom: 5px solid var(--secondary-color);
+            border-bottom: 5px solid var(--gold);
         }
 
         .header-container {
-            max-width: 1000px;
+            max-width: 960px;
             margin: 0 auto;
         }
 
         header h1 {
-            font-size: 2.5rem;
+            font-size: 2.75rem;
             margin: 0 0 0.5rem 0;
-            letter-spacing: 1px;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
+            font-weight: 800;
         }
 
-        header p {
-            font-size: 1.1rem;
-            margin: 0 0 1.5rem 0;
+        header .subtitle {
+            font-size: 1.2rem;
+            margin: 0 auto 1.75rem auto;
             color: #cbd5e1;
+            max-width: 760px;
+            font-weight: 400;
         }
 
         .badge-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 10px;
+            gap: 12px;
         }
 
         .badge {
-            padding: 0.5rem 1rem;
+            padding: 0.5rem 1.1rem;
             border-radius: 4px;
-            font-weight: bold;
-            font-size: 0.85rem;
+            font-weight: 700;
+            font-size: 0.8rem;
             text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
         }
 
         .badge-active {
-            background-color: #10b981; /* Emerald Green */
+            background-color: var(--emerald-badge);
             color: #ffffff;
         }
 
         .badge-cert {
-            background-color: var(--secondary-color);
+            background-color: var(--gold);
             color: #ffffff;
         }
 
         .badge-card {
-            background-color: #3b82f6; /* Blue */
+            background-color: var(--blue-badge);
             color: #ffffff;
         }
 
+        .badge-Sole {
+            background-color: #334155;
+            border: 1px solid var(--gold);
+            color: #f8fafc;
+        }
+
+        /* Main Layout */
         main {
-            max-width: 1000px;
-            margin: 2rem auto;
+            max-width: 1140px;
+            margin: 2.5rem auto;
             padding: 0 1.5rem;
         }
 
+        /* Hero / Value Proposition */
         .hero {
             background-color: var(--card-bg);
             border-radius: 8px;
-            padding: 2.5rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            padding: 2.25rem 2.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
             margin-bottom: 2rem;
-            border-left: 5px solid var(--primary-color);
+            border-left: 6px solid var(--primary-navy);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
         }
 
         .hero h2 {
-            margin-top: 0;
-            color: var(--primary-color);
+            margin: 0;
+            color: var(--primary-navy);
             font-size: 1.75rem;
         }
 
-        .grid {
+        .hero p {
+            margin: 0;
+            font-size: 1.05rem;
+            color: var(--text-muted);
+        }
+
+        /* Past Performance Highlight Banner */
+        .performance-banner {
+            background: linear-gradient(to right, #0f2942, #163a5f);
+            color: #ffffff;
+            border-radius: 8px;
+            padding: 1.75rem 2.25rem;
+            margin-bottom: 2.5rem;
+            border-left: 6px solid var(--gold);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .performance-banner .tag {
+            display: inline-block;
+            background-color: var(--gold);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 0.25rem 0.65rem;
+            border-radius: 3px;
+            margin-bottom: 0.6rem;
+            letter-spacing: 0.5px;
+        }
+
+        .performance-banner h3 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.35rem;
+            color: #ffffff;
+        }
+
+        .performance-banner p {
+            margin: 0;
+            color: #e2e8f0;
+            font-size: 0.98rem;
+        }
+
+        /* Section Headings */
+        .section-title {
+            color: var(--primary-navy);
+            font-size: 1.5rem;
+            margin: 0 0 1.25rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* Core Competencies 3-Column Grid */
+        .pillars-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 1.5rem;
-            margin-bottom: 2rem;
+            margin-bottom: 2.5rem;
         }
 
         .card {
             background-color: var(--card-bg);
             border-radius: 8px;
             padding: 2rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-featured {
+            border-top: 4px solid var(--emerald);
+        }
+
+        .card-standard {
+            border-top: 4px solid var(--primary-navy);
         }
 
         .card h3 {
             margin-top: 0;
-            color: var(--primary-color);
-            border-bottom: 2px solid var(--secondary-color);
-            padding-bottom: 0.5rem;
-            font-size: 1.3rem;
+            color: var(--primary-navy);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 0.6rem;
+            font-size: 1.25rem;
         }
 
-        .card h4 {
-            color: var(--primary-color);
-            margin: 1.5rem 0 0.5rem 0;
+        .card-region {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--emerald);
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.4px;
         }
 
-        .card p, .card ul {
-            margin: 0;
-            padding: 0;
+        .card p {
+            margin: 0 0 1rem 0;
             font-size: 0.95rem;
+            color: var(--text-muted);
         }
 
         .card ul {
             list-style-type: none;
+            margin: 0 0 1.25rem 0;
+            padding: 0;
+            font-size: 0.93rem;
         }
 
         .card li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.55rem;
             padding-left: 1.25rem;
             position: relative;
+            color: var(--text-dark);
         }
 
         .card li::before {
             content: "▪";
-            color: var(--secondary-color);
+            color: var(--gold);
             position: absolute;
             left: 0;
+            font-weight: bold;
+        }
+
+        .code-pills {
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid #f1f5f9;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .pill {
+            background-color: #f1f5f9;
+            color: var(--primary-navy);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.25rem 0.55rem;
+            border-radius: 4px;
+            border: 1px solid #cbd5e1;
+        }
+
+        /* Two-Column Lower Grid (Codes Table + Corporate Profile) */
+        .lower-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 1rem;
-            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            font-size: 0.88rem;
         }
 
         th, td {
             text-align: left;
-            padding: 0.75rem;
-            border-bottom: 1px solid var(--border-color);
+            padding: 0.65rem 0.75rem;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
         }
 
         th {
             background-color: #f8fafc;
-            color: var(--primary-color);
-            font-weight: bold;
+            color: var(--primary-navy);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.5px;
+        }
+
+        .code-badge {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-weight: 700;
+            color: var(--primary-navy);
+            background: #f1f5f9;
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
         }
 
         .profile-table td {
-            padding: 0.5rem 0;
+            padding: 0.55rem 0;
         }
 
         .profile-table td:first-child {
-            font-weight: bold;
-            color: #64748b;
-            width: 40%;
+            font-weight: 700;
+            color: #475569;
+            width: 42%;
         }
 
-        footer {
-            background-color: var(--primary-color);
-            color: #cbd5e1;
-            padding: 2rem 1.5rem;
-            text-align: center;
-            font-size: 0.85rem;
-            border-top: 5px solid var(--secondary-color);
+        .contact-box {
+            margin-top: 1.5rem;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid var(--gold);
+            padding: 1.25rem;
+            border-radius: 6px;
         }
 
-        footer p {
-            margin: 0.5rem 0;
+        .contact-box h4 {
+            margin: 0 0 0.5rem 0;
+            color: var(--primary-navy);
+            font-size: 1.05rem;
         }
 
         .contact-email {
-            font-weight: bold;
-            color: var(--secondary-color);
-            text-decoration: none;
+            font-weight: 700;
+            color: var(--primary-navy);
+            text-decoration: underline;
         }
 
         .contact-email:hover {
-            text-decoration: underline;
+            color: var(--gold);
+        }
+
+        .btn-row {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-navy);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.6rem 1.1rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background-color 0.15s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-navy);
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: #ffffff;
+        }
+
+        .btn-gold:hover {
+            background-color: #8c733b;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-navy);
+            color: #cbd5e1;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 5px solid var(--gold);
+        }
+
+        footer p {
+            margin: 0.4rem 0;
+        }
+
+        @media (max-width: 860px) {
+            .lower-grid {
+                grid-template-columns: 1fr;
+            }
+            .top-bar-inner {
+                flex-direction: column;
+                text-align: center;
+            }
         }
 
         @media (max-width: 600px) {
             header h1 {
                 font-size: 2rem;
             }
-            .hero {
+            .hero, .performance-banner, .card {
                 padding: 1.5rem;
             }
-            .card {
-                padding: 1.5rem;
+        }
+
+        @media print {
+            .top-bar, .btn-row {
+                display: none;
+            }
+            body {
+                background: #ffffff;
+            }
+            .card, .hero, .performance-banner {
+                box-shadow: none;
+                border: 1px solid #cccccc;
             }
         }
     </style>
 </head>
 <body>
 
+    <!-- Contracting Officer Quick-Reference Bar -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-bar-ids">
+                <span><strong>UEI:</strong> DBSSBG6DE3F4</span>
+                <span><strong>CAGE:</strong> 21B29</span>
+                <span><strong>Status:</strong> SBA-Certified SDVOSB</span>
+                <span><strong>Primary NAICS:</strong> 541620</span>
+            </div>
+            <div class="top-bar-contact">
+                <a href="tel:7573519372">757-351-9372</a>
+                <a href="mailto:contracting@certairis.com">contracting@certairis.com</a>
+            </div>
+        </div>
+    </div>
+
     <header>
         <div class="header-container">
             <h1>Certairis LLC</h1>
-            <p>Federal Supply Chain Solutions & Technology Procurement</p>
+            <p class="subtitle">Environmental & Aquatic Consulting, eDNA Field Studies, and Mission-Critical Federal Procurement</p>
             <div class="badge-container">
                 <div class="badge badge-active">SAM.gov Status: Active</div>
-                <div class="badge badge-cert">SBA Certified SDVOSB</div>
-                <div class="badge badge-card">GPC Authorized</div>
+                <div class="badge badge-cert">SBA-Certified SDVOSB</div>
+                <div class="badge badge-card">GPC Micro-Purchase Ready</div>
+                <div class="badge badge-Sole">FAR 19.1406 Sole-Source Eligible</div>
             </div>
         </div>
     </header>
 
     <main>
+        <!-- Hero Section -->
         <section class="hero">
-            <h2>Mission-Critical Supply & Logistics</h2>
-            <p>Providing streamlined, reliable logistics, mission-critical technology routing, and analytical consulting services to the Department of Veterans Affairs, Department of Defense, and civil federal agencies.</p>
+            <h2>Precision Field Science & Rapid Federal Fulfillment</h2>
+            <p>Certairis LLC is an SBA-Certified Service-Disabled Veteran-Owned Small Business (SDVOSB) headquartered in Chesapeake, Virginia. We combine specialized environmental consulting and remote biological field studies (eDNA, fisheries, and natural resource monitoring) across Western and Northeastern regions with rapid commercial-off-the-shelf (COTS) IT and clinical hardware procurement in the Hampton Roads defense and medical corridor.</p>
         </section>
 
-        <div class="grid">
-            <section class="card">
-                <h3>Core Competencies</h3>
-                <p>Certairis LLC functions as a highly precise corporate broker and logistics conduit link. We deliver commercial-off-the-shelf (COTS) enterprise hardware and clinical apparatus to government deployment sites through validated tier-1 manufacturer distribution frameworks.</p>
-                
-                <h4>Information Technology Infrastructure</h4>
-                <p>Direct deployment routing of compute servers, secure localized storage hardware, productivity network appliances, and workplace workstations.</p>
+        <!-- Active Federal Past Performance Highlight -->
+        <section class="performance-banner">
+            <span class="tag">Active Federal Past Performance</span>
+            <h3>U.S. Department of the Interior — Bureau of Land Management (BLM Montana-Dakotas)</h3>
+            <p><strong>Wilderness eDNA Sampling & Threatened Species Monitoring (NAICS 541620 | PSC B516):</strong> Currently executing multi-season wilderness environmental DNA (eDNA) water sampling, Bull Trout aquatic presence/absence monitoring, backcountry stream reconnaissance, and biological data analysis through November 2027.</p>
+        </section>
 
-                <h4>Clinical Medical Diagnostics</h4>
-                <p>Sourcing and supply management of modern diagnostic equipment, clinical procedure configurations, and medical-surgical hardware platforms.</p>
-
-                <h4>Data & Environmental Consulting</h4>
-                <p>Providing agile technical data analysis, surveying management coordination, and general environmental system optimization support.</p>
+        <!-- Three Core Competency Pillars -->
+        <h2 class="section-title">Core Competencies & Service Pillars</h2>
+        <div class="pillars-grid">
+            <!-- Pillar 1: Environmental & eDNA -->
+            <section class="card card-featured">
+                <div class="card-region">Western & Northeastern U.S. Operations</div>
+                <h3>Environmental, eDNA & Aquatic Studies</h3>
+                <p>Field-proven natural resource consulting, remote backcountry reconnaissance, and biological monitoring for DOI (BLM, USFWS, NPS), USDA Forest Service (USFS), NOAA, and USACE.</p>
+                <ul>
+                    <li><strong>eDNA Field Sampling:</strong> Stream & watershed environmental DNA collection for threatened, endangered, and invasive aquatic species (Bull Trout, native salmonids, amphibians).</li>
+                    <li><strong>Fisheries & Wildlife Surveys:</strong> Habitat assessments, presence/absence studies, and aquatic resource inventories.</li>
+                    <li><strong>Forestry & Land Management Support:</strong> Field data collection, GIS mapping, water quality monitoring, and NEPA technical support.</li>
+                </ul>
+                <div class="code-pills">
+                    <span class="pill">NAICS 541620</span>
+                    <span class="pill">NAICS 541690</span>
+                    <span class="pill">NAICS 115310</span>
+                    <span class="pill">NAICS 541380</span>
+                    <span class="pill">PSC B516</span>
+                    <span class="pill">PSC F099 / F020</span>
+                </div>
             </section>
 
+            <!-- Pillar 2: Clinical & Scientific Equipment -->
+            <section class="card card-standard">
+                <div class="card-region">Hampton Roads / VISN 6 & Direct Federal</div>
+                <h3>Clinical, Diagnostic & Scientific Supply</h3>
+                <p>Targeted sourcing and authorized fulfillment of clinical medical apparatus, diagnostic instrumentation, and environmental field sampling gear for VA Medical Centers, DHA, and federal labs.</p>
+                <ul>
+                    <li><strong>Clinical & Medical Diagnostics:</strong> Patient monitoring, diagnostic platforms, and medical-surgical equipment configurations.</li>
+                    <li><strong>Field & Lab Instrumentation:</strong> Water quality sondes, peristaltic eDNA sampling systems, sterile filtration consumables, and GPS/telemetry gear.</li>
+                    <li><strong>Rapid Micro-Purchase Fulfillment:</strong> Streamlined quotes for Government Purchase Card (GPC) and simplified acquisition orders.</li>
+                </ul>
+                <div class="code-pills">
+                    <span class="pill">NAICS 334510</span>
+                    <span class="pill">NAICS 423450</span>
+                    <span class="pill">PSC 6515</span>
+                    <span class="pill">PSC 6640</span>
+                </div>
+            </section>
+
+            <!-- Pillar 3: Enterprise IT & COTS Hardware -->
+            <section class="card card-standard">
+                <div class="card-region">Norfolk / Hampton Roads Defense Corridor</div>
+                <h3>Enterprise IT & COTS Infrastructure</h3>
+                <p>Reliable logistics and value-added procurement of commercial-off-the-shelf (COTS) compute, network, and ruggedized field hardware for DOD, Navy, USCG, and civil agencies.</p>
+                <ul>
+                    <li><strong>Compute & Storage:</strong> Enterprise rack servers, localized secure storage arrays, and edge compute nodes.</li>
+                    <li><strong>Network & End-User Hardware:</strong> Ruggedized field tablets, workstations, switches, and tactical power/UPS systems.</li>
+                    <li><strong>TAA & BAA Compliance:</strong> Verified supply chains adhering to Buy American Act and Trade Agreements Act requirements.</li>
+                </ul>
+                <div class="code-pills">
+                    <span class="pill">NAICS 334111</span>
+                    <span class="pill">NAICS 541519</span>
+                    <span class="pill">PSC 7B22</span>
+                    <span class="pill">PSC 7E20</span>
+                </div>
+            </section>
+        </div>
+
+        <!-- Lower Two-Column Section: Codes & Corporate Profile -->
+        <div class="lower-grid">
             <section class="card">
-                <h3>Federal Codes & Registration</h3>
-                <p>Our entity registration profile is built to accurately process simplified acquisitions, direct GPC micro-purchases, and dedicated socio-economic set-aside solicitations.</p>
+                <h3>Federal NAICS & PSC Classifications</h3>
+                <p>Structured to support SDVOSB Set-Asides, Sole-Source awards (FAR 19.1406), BPA Call Orders, Simplified Acquisitions (SAT), and direct GPC Micro-Purchases.</p>
                 
                 <table>
                     <thead>
                         <tr>
                             <th>Type</th>
                             <th>Code</th>
-                            <th>Official Description</th>
+                            <th>Official Federal Description</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td>NAICS</td>
-                            <td><strong>334510</strong></td>
-                            <td>Electromedical & Electrotherapeutic Apparatus (Primary)</td>
+                            <td><span class="code-badge">541620</span></td>
+                            <td>Environmental Consulting Services <strong>(Primary)</strong></td>
                         </tr>
                         <tr>
                             <td>NAICS</td>
-                            <td><strong>334111</strong></td>
-                            <td>Electronic Computer Manufacturing</td>
+                            <td><span class="code-badge">541690</span></td>
+                            <td>Other Scientific and Technical Consulting Services</td>
                         </tr>
                         <tr>
                             <td>NAICS</td>
-                            <td><strong>541620</strong></td>
-                            <td>Environmental Consulting Services</td>
+                            <td><span class="code-badge">115310</span></td>
+                            <td>Support Activities for Forestry</td>
+                        </tr>
+                        <tr>
+                            <td>NAICS</td>
+                            <td><span class="code-badge">541380</span></td>
+                            <td>Testing Laboratories (eDNA & Environmental Analysis)</td>
+                        </tr>
+                        <tr>
+                            <td>NAICS</td>
+                            <td><span class="code-badge">334510</span></td>
+                            <td>Electromedical & Electrotherapeutic Apparatus</td>
+                        </tr>
+                        <tr>
+                            <td>NAICS</td>
+                            <td><span class="code-badge">334111</span></td>
+                            <td>Electronic Computer Manufacturing / COTS Hardware</td>
                         </tr>
                         <tr>
                             <td>PSC</td>
-                            <td><strong>7E20</strong></td>
-                            <td>IT/End User: Workspace & Productivity Tool (Hw)</td>
+                            <td><span class="code-badge">B516</span></td>
+                            <td>Special Studies/Analysis: Animal & Fisheries</td>
                         </tr>
                         <tr>
                             <td>PSC</td>
-                            <td><strong>7B22</strong></td>
-                            <td>IT/Compute: Servers (Hardware)</td>
+                            <td><span class="code-badge">F099 / F020</span></td>
+                            <td>Natural Resources, Conservation & Fisheries Support</td>
                         </tr>
                         <tr>
                             <td>PSC</td>
-                            <td><strong>6515</strong></td>
-                            <td>Medical Instruments, Equipment & Supplies</td>
+                            <td><span class="code-badge">6515</span></td>
+                            <td>Medical and Surgical Instruments, Equipment & Supplies</td>
+                        </tr>
+                        <tr>
+                            <td>PSC</td>
+                            <td><span class="code-badge">7B22 / 7E20</span></td>
+                            <td>IT Compute Servers & End-User Workspace Hardware</td>
                         </tr>
                     </tbody>
                 </table>
             </section>
 
             <section class="card">
-                <h3>Corporate Profile</h3>
+                <h3>Corporate Profile & Procurement Data</h3>
                 <table class="profile-table">
                     <tbody>
                         <tr>
-                            <td>Legal Name:</td>
+                            <td>Legal Entity Name:</td>
                             <td>Certairis LLC</td>
                         </tr>
                         <tr>
                             <td>Socio-Economic:</td>
-                            <td>SBA-Certified SDVOSB</td>
+                            <td>SBA-Certified SDVOSB / VOSB</td>
                         </tr>
                         <tr>
-                            <td>UEI:</td>
-                            <td><code>DBSSBG6DE3F4</code></td>
+                            <td>Unique Entity ID (UEI):</td>
+                            <td><span class="code-badge">DBSSBG6DE3F4</span></td>
                         </tr>
                         <tr>
                             <td>CAGE Code:</td>
-                            <td><code>21B29</code></td>
+                            <td><span class="code-badge">21B29</span></td>
                         </tr>
                         <tr>
-                            <td>Primary Location:</td>
+                            <td>Headquarters:</td>
                             <td>Chesapeake / Hampton Roads, VA</td>
                         </tr>
                         <tr>
-                            <td>Payment Terms:</td>
-                            <td>Government Purchase Cards (GPC) Accepted</td>
+                            <td>Service Regions:</td>
+                            <td>Western & Northeastern U.S. (Environmental) | Norfolk / Mid-Atlantic (Supply)</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Vehicles:</td>
+                            <td>WAWF / IPP, EFT, & Government Purchase Cards (GPC)</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h4>Direct Contact</h4>
-                <p style="margin-top: 0.5rem;">
-                    <strong>Walt Williams.</strong>, Managing Member<br>
-                    Phone: 757-351-9372<br>
-                    Official Email: <a href="mailto:contracting@certairis.com" class="contact-email">contracting@certairis.com</a>
-                </p>
+                <div class="contact-box">
+                    <h4>Direct Contracting Point of Contact</h4>
+                    <p style="margin: 0; font-size: 0.92rem; color: var(--text-dark);">
+                        <strong>Walt Williams</strong>, Managing Member<br>
+                        Phone: <a href="tel:7573519372" style="color: var(--primary-navy); text-decoration: none; font-weight: 600;">757-351-9372</a><br>
+                        Email: <a href="mailto:contracting@certairis.com" class="contact-email">contracting@certairis.com</a>
+                    </p>
+                    <div class="btn-row">
+                        <a href="mailto:contracting@certairis.com?subject=RFQ%20/%20Capabilities%20Inquiry%20-%20Certairis%20LLC" class="btn btn-gold">Request a Quote / Capabilities</a>
+                    </div>
+                </div>
             </section>
         </div>
     </main>
 
     <footer>
-        <p>Sourced items comply with the Buy American Act and Trade Agreements Act (TAA) frameworks where applicable.</p>
-        <p>Primary Facility Address Registered: Chesapeake, Virginia, United States. © 2026 Certairis LLC. All Rights Reserved.</p>
+        <p><strong>Certairis LLC</strong> | UEI: DBSSBG6DE3F4 | CAGE: 21B29 | SBA-Certified Service-Disabled Veteran-Owned Small Business (SDVOSB)</p>
+        <p>Sourced hardware complies with Buy American Act (BAA) and Trade Agreements Act (TAA) frameworks where applicable.</p>
+        <p>Headquartered in Chesapeake, Virginia, United States. © 2026 Certairis LLC. All Rights Reserved.</p>
     </footer>
 
 </body>
