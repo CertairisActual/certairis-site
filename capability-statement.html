@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certairis LLC - Federal Capability Statement</title>
+    <style>
+        :root {
+            --navy: #0a1e38;
+            --navy-light: #15345c;
+            --gold: #a68b4c;
+            --emerald: #0d9488;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --bg-tint: #f8fafc;
+            --border: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @page {
+            size: 8.5in 11in;
+            margin: 0mm;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 8.5in;
+            height: 11in;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text-dark);
+            background-color: #ffffff;
+            line-height: 1.35;
+        }
+
+        /* 8.5 x 11 Exact Single Page Container */
+        .page {
+            width: 8.5in;
+            height: 10.95in;
+            margin: 0 auto;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+            page-break-after: avoid;
+            page-break-inside: avoid;
+        }
+
+        /* Header Banner */
+        header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: #ffffff;
+            padding: 0.28in 0.42in 0.22in 0.42in;
+            border-bottom: 4px solid var(--gold);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-left h1 {
+            margin: 0;
+            font-size: 24pt;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .brand-left .tagline {
+            margin: 4px 0 0 0;
+            font-size: 9.2pt;
+            color: #cbd5e1;
+            font-weight: 500;
+        }
+
+        .doc-title-right {
+            text-align: right;
+        }
+
+        .doc-title-right .cap-label {
+            font-size: 12.5pt;
+            font-weight: 800;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0 0 6px 0;
+        }
+
+        .badge-row {
+            display: flex;
+            gap: 6px;
+            justify-content: flex-end;
+        }
+
+        .badge {
+            font-size: 7pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 3.5px 7px;
+            border-radius: 3px;
+            letter-spacing: 0.4px;
+            white-space: nowrap;
+        }
+
+        .b-sdvosb { background: var(--gold); color: #ffffff; }
+        .b-sam { background: #10b981; color: #ffffff; }
+        .b-gpc { background: #2563eb; color: #ffffff; }
+
+        /* Clean 5-Box Identifier Bar */
+        .id-strip {
+            background-color: #061325;
+            color: #ffffff;
+            padding: 8px 0.42in;
+            display: grid;
+            grid-template-columns: 1.05fr 0.85fr 1fr 1.65fr 1.15fr;
+            gap: 10px;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .id-item {
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid rgba(255, 255, 255, 0.15);
+            padding-right: 8px;
+        }
+
+        .id-item:last-child {
+            border-right: none;
+            padding-right: 0;
+        }
+
+        .id-label {
+            font-size: 6.5pt;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 1px;
+        }
+
+        .id-value {
+            font-size: 8.5pt;
+            font-weight: 700;
+            color: #ffffff;
+            white-space: nowrap;
+        }
+
+        /* Content Body */
+        .content {
+            padding: 0.18in 0.42in;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.14in;
+        }
+
+        /* Corporate Overview */
+        .overview-box {
+            border-left: 4px solid var(--navy);
+            background: var(--bg-tint);
+            padding: 8px 12px;
+            font-size: 8.8pt;
+            color: var(--text-dark);
+        }
+
+        .overview-box strong {
+            color: var(--navy);
+        }
+
+        /* Two Column Main Grid */
+        .main-columns {
+            display: grid;
+            grid-template-columns: 1.55fr 1fr;
+            gap: 0.22in;
+        }
+
+        .col-left, .col-right {
+            display: flex;
+            flex-direction: column;
+            gap: 0.14in;
+        }
+
+        h2 {
+            margin: 0 0 6px 0;
+            font-size: 10pt;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--navy);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 2px;
+        }
+
+        .comp-block {
+            margin-bottom: 8px;
+        }
+
+        .comp-block h3 {
+            margin: 0 0 3px 0;
+            font-size: 9.2pt;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 14px;
+            font-size: 8.4pt;
+            color: var(--text-dark);
+        }
+
+        li {
+            margin-bottom: 2.5px;
+        }
+
+        /* Past Performance Highlight Box */
+        .past-perf-card {
+            background: linear-gradient(135deg, #0f2942 0%, #163a5f 100%);
+            color: #ffffff;
+            padding: 10px 13px;
+            border-radius: 5px;
+            border-left: 4px solid var(--gold);
+        }
+
+        .past-perf-card .pp-tag {
+            font-size: 6.8pt;
+            text-transform: uppercase;
+            font-weight: 700;
+            background: var(--gold);
+            color: #ffffff;
+            padding: 2px 6px;
+            border-radius: 2px;
+            display: inline-block;
+            margin-bottom: 3px;
+        }
+
+        .past-perf-card h3 {
+            margin: 0 0 3px 0;
+            font-size: 9.2pt;
+            color: #ffffff;
+        }
+
+        .past-perf-card p {
+            margin: 0;
+            font-size: 8.2pt;
+            color: #e2e8f0;
+            line-height: 1.35;
+        }
+
+        /* Right Sidebar Boxes */
+        .side-card {
+            background: var(--bg-tint);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            padding: 9px 11px;
+        }
+
+        .code-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 7.8pt;
+        }
+
+        .code-table td {
+            padding: 3px 2px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+
+        .code-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .code-num {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-weight: 700;
+            color: var(--navy);
+            width: 56px;
+            white-space: nowrap;
+        }
+
+        .diff-list {
+            padding-left: 13px;
+            font-size: 8.1pt;
+        }
+
+        .diff-list li {
+            margin-bottom: 3.5px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--navy);
+            color: #ffffff;
+            padding: 0.14in 0.42in;
+            border-top: 4px solid var(--gold);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8.2pt;
+        }
+
+        .footer-contact strong {
+            color: var(--gold);
+        }
+
+        .footer-right {
+            text-align: right;
+            font-size: 8pt;
+            color: #cbd5e1;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <div>
+            <!-- Header -->
+            <header>
+                <div class="brand-left">
+                    <h1>Certairis LLC</h1>
+                    <p class="tagline">Environmental &amp; eDNA Field Studies | Scientific, Clinical &amp; COTS IT Procurement</p>
+                </div>
+                <div class="doc-title-right">
+                    <div class="cap-label">Capability Statement</div>
+                    <div class="badge-row">
+                        <span class="badge b-sdvosb">SBA-Certified SDVOSB</span>
+                        <span class="badge b-sam">SAM Active</span>
+                        <span class="badge b-gpc">GPC Accepted</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Structured 5-Column Identifier Strip -->
+            <div class="id-strip">
+                <div class="id-item">
+                    <span class="id-label">UEI Number</span>
+                    <span class="id-value">DBSSBG6DE3F4</span>
+                </div>
+                <div class="id-item">
+                    <span class="id-label">CAGE Code</span>
+                    <span class="id-value">21B29</span>
+                </div>
+                <div class="id-item">
+                    <span class="id-label">Primary NAICS</span>
+                    <span class="id-value">541620</span>
+                </div>
+                <div class="id-item">
+                    <span class="id-label">Socio-Economic Status</span>
+                    <span class="id-value">SDVOSB / VOSB (Sole-Source Eligible)</span>
+                </div>
+                <div class="id-item">
+                    <span class="id-label">Headquarters</span>
+                    <span class="id-value">Chesapeake, VA</span>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="content">
+                <!-- Executive Summary -->
+                <div class="overview-box">
+                    <strong>Corporate Overview:</strong> Certairis LLC is an SBA-Certified Service-Disabled Veteran-Owned Small Business (SDVOSB) providing remote environmental consulting, environmental DNA (eDNA) water sampling, and aquatic/fisheries studies, alongside rapid commercial-off-the-shelf (COTS) clinical, scientific, and enterprise IT hardware fulfillment for federal, defense, and civil agencies.
+                </div>
+
+                <!-- 2-Column Body -->
+                <div class="main-columns">
+                    <!-- Left Column: Competencies & Past Performance -->
+                    <div class="col-left">
+                        <div>
+                            <h2>Core Competencies</h2>
+
+                            <div class="comp-block">
+                                <h3>1. Environmental, eDNA &amp; Aquatic Field Studies</h3>
+                                <ul>
+                                    <li><strong>Environmental DNA (eDNA) Sampling:</strong> Remote &amp; wilderness stream water collection using standardized protocols (USFS NGC / USFWS) for threatened, endangered, and invasive aquatic species (Bull Trout, native salmonids, amphibians, mussels).</li>
+                                    <li><strong>Fisheries &amp; Wildlife Monitoring:</strong> Presence/absence surveys, aquatic habitat assessments, stream temperature/water quality logging, and biological inventories (PSC B516).</li>
+                                    <li><strong>Forestry, GIS &amp; NEPA Technical Support:</strong> Field reconnaissance, spatial data analysis, watershed mapping, and natural resource management support (NAICS 541620, 115310).</li>
+                                </ul>
+                            </div>
+
+                            <div class="comp-block">
+                                <h3>2. Clinical, Diagnostic &amp; Scientific Supply</h3>
+                                <ul>
+                                    <li><strong>Medical &amp; Surgical Apparatus:</strong> Diagnostic instrumentation, patient monitoring platforms, and clinical procedure hardware for VA Medical Centers and DHA facilities (PSC 6515).</li>
+                                    <li><strong>Field &amp; Lab Instrumentation:</strong> Peristaltic eDNA sampling kits, sterile filter capsules, multi-parameter water quality sondes, and telemetry/GPS field equipment (PSC 6640).</li>
+                                </ul>
+                            </div>
+
+                            <div class="comp-block" style="margin-bottom: 0;">
+                                <h3>3. Enterprise IT &amp; COTS Infrastructure</h3>
+                                <ul>
+                                    <li><strong>Mission-Critical Hardware:</strong> Compute servers, localized storage arrays, ruggedized field tablets, network switches, and workplace workstations (PSC 7B22, 7E20).</li>
+                                    <li><strong>Supply Chain Compliance:</strong> Full adherence to Buy American Act (BAA) and Trade Agreements Act (TAA) requirements through tier-1 distribution channels.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Active Past Performance -->
+                        <div>
+                            <h2>Past Performance Highlight</h2>
+                            <div class="past-perf-card">
+                                <span class="pp-tag">Active Federal Contract (PoP Through Nov 2027)</span>
+                                <h3>U.S. Department of the Interior — Bureau of Land Management (BLM Montana-Dakotas)</h3>
+                                <p><strong>Wilderness eDNA Sampling &amp; Bull Trout Monitoring (NAICS 541620 | PSC B516 | Value: $32,720):</strong> Executing multi-season wilderness eDNA water sampling, Bull Trout presence/absence checks, remote backcountry stream reconnaissance, and biological data reporting across Montana wilderness watersheds.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Codes & Differentiators -->
+                    <div class="col-right">
+                        <div class="side-card">
+                            <h2>NAICS &amp; PSC Codes</h2>
+                            <table class="code-table">
+                                <tbody>
+                                    <tr>
+                                        <td class="code-num">541620</td>
+                                        <td>Environmental Consulting Services <strong>(Primary)</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">541690</td>
+                                        <td>Other Scientific &amp; Technical Consulting</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">115310</td>
+                                        <td>Support Activities for Forestry</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">541380</td>
+                                        <td>Testing Laboratories (eDNA / Water Analysis)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">334510</td>
+                                        <td>Electromedical &amp; Diagnostic Apparatus</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">334111</td>
+                                        <td>Electronic Computer &amp; COTS Hardware</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">PSC B516</td>
+                                        <td>Special Studies: Animal &amp; Fisheries</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">PSC F099</td>
+                                        <td>Natural Resources &amp; Conservation Support</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">PSC F020</td>
+                                        <td>Natural Resources: Fisheries &amp; Land Use</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">PSC 6515</td>
+                                        <td>Medical &amp; Surgical Instruments/Supplies</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="code-num">PSC 7B22</td>
+                                        <td>IT Compute Servers &amp; Peripherals (7E20)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="side-card">
+                            <h2>Key Differentiators</h2>
+                            <ul class="diff-list">
+                                <li><strong>Field-Proven Wilderness Execution:</strong> Active DOI/BLM past performance conducting self-supported backcountry eDNA sampling for ESA-listed threatened species.</li>
+                                <li><strong>Streamlined Award Vehicles:</strong> Eligible for SDVOSB Sole-Source (FAR 19.1406), VA Vets First set-asides, Simplified Acquisitions (&lt;$250k), and instant GPC Micro-Purchases (&lt;$10k).</li>
+                                <li><strong>Agile Deployment &amp; Logistics:</strong> Headquartered in Hampton Roads, VA with mobile field deployment capability and nationwide vendor distribution networks.</li>
+                                <li><strong>Zero-Friction Administration:</strong> Responsive quoting, WAWF/IPP invoicing proficiency, and strict QA/QC chain-of-custody compliance.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-contact">
+                <strong>Point of Contact:</strong> Walt Williams, Managing Member | <strong>Phone:</strong> 757-351-9372 | <strong>Email:</strong> contracting@certairis.com | <strong>Web:</strong> certairis.com
+            </div>
+            <div class="footer-right">
+                Chesapeake, VA • UEI: DBSSBG6DE3F4 • CAGE: 21B29
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
