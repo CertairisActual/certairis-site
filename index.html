@@ -38,39 +38,55 @@
         /* Top Identifier Bar for Contracting Officers */
         .top-bar {
             background-color: #061325;
-            color: #e2e8f0;
-            font-size: 0.85rem;
-            padding: 0.5rem 1.5rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            padding: 0.65rem 1.5rem;
+            border-bottom: 1px solid #1e293b;
         }
 
         .top-bar-inner {
             max-width: 1140px;
             margin: 0 auto;
-            display: flex;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(5, auto);
             justify-content: space-between;
             align-items: center;
-            gap: 0.5rem;
+            gap: 1rem;
         }
 
-        .top-bar-ids span {
-            margin-right: 1.25rem;
-            display: inline-block;
+        .id-item {
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid rgba(255, 255, 255, 0.15);
+            padding-right: 1.5rem;
         }
 
-        .top-bar-ids strong {
+        .id-item:last-child {
+            border-right: none;
+            padding-right: 0;
+        }
+
+        .id-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
             color: var(--gold);
+            font-weight: 700;
+            line-height: 1.2;
         }
 
-        .top-bar-contact a {
+        .id-value {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #ffffff;
+            white-space: nowrap;
+        }
+
+        .id-value a {
             color: #ffffff;
             text-decoration: none;
-            font-weight: 600;
-            margin-left: 1rem;
         }
 
-        .top-bar-contact a:hover {
+        .id-value a:hover {
             color: var(--gold);
         }
 
@@ -471,15 +487,25 @@
     <!-- Contracting Officer Quick-Reference Bar -->
     <div class="top-bar">
         <div class="top-bar-inner">
-            <div class="top-bar-ids">
-                <span><strong>UEI:</strong> DBSSBG6DE3F4</span>
-                <span><strong>CAGE:</strong> 21B29</span>
-                <span><strong>Status:</strong> SBA-Certified SDVOSB</span>
-                <span><strong>Primary NAICS:</strong> 541620</span>
+            <div class="id-item">
+                <span class="id-label">UEI Number</span>
+                <span class="id-value">DBSSBG6DE3F4</span>
             </div>
-            <div class="top-bar-contact">
-                <a href="tel:7573519372">757-351-9372</a>
-                <a href="mailto:contracting@certairis.com">contracting@certairis.com</a>
+            <div class="id-item">
+                <span class="id-label">CAGE Code</span>
+                <span class="id-value">21B29</span>
+            </div>
+            <div class="id-item">
+                <span class="id-label">Primary NAICS</span>
+                <span class="id-value">541620</span>
+            </div>
+            <div class="id-item">
+                <span class="id-label">Socio-Economic Status</span>
+                <span class="id-value">SBA-Certified SDVOSB</span>
+            </div>
+            <div class="id-item">
+                <span class="id-label">Direct Contracting</span>
+                <span class="id-value"><a href="tel:7573519372">757-351-9372</a> &nbsp;|&nbsp; <a href="mailto:contracting@certairis.com">contracting@certairis.com</a></span>
             </div>
         </div>
     </div>
@@ -501,7 +527,7 @@
         <!-- Hero Section -->
         <section class="hero">
             <h2>Precision Field Science & Rapid Federal Fulfillment</h2>
-            <p>Certairis LLC is an SBA-Certified Service-Disabled Veteran-Owned Small Business (SDVOSB) headquartered in Chesapeake, Virginia. We combine specialized environmental consulting and remote biological field studies (eDNA, fisheries, and natural resource monitoring) across Western and Northeastern regions with rapid commercial-off-the-shelf (COTS) IT and clinical hardware procurement in the Hampton Roads defense and medical corridor.</p>
+            <p>Certairis LLC is an SBA-Certified Service-Disabled Veteran-Owned Small Business (SDVOSB) headquartered in Chesapeake, Virginia. We combine specialized environmental consulting and remote biological field studies (eDNA, fisheries, and natural resource monitoring) with rapid commercial-off-the-shelf (COTS) IT, scientific, and clinical hardware procurement for federal, defense, and civil agencies.</p>
         </section>
 
         <!-- Active Federal Past Performance Highlight -->
@@ -516,7 +542,6 @@
         <div class="pillars-grid">
             <!-- Pillar 1: Environmental & eDNA -->
             <section class="card card-featured">
-                <div class="card-region">Western & Northeastern U.S. Operations</div>
                 <h3>Environmental, eDNA & Aquatic Studies</h3>
                 <p>Field-proven natural resource consulting, remote backcountry reconnaissance, and biological monitoring for DOI (BLM, USFWS, NPS), USDA Forest Service (USFS), NOAA, and USACE.</p>
                 <ul>
@@ -536,7 +561,6 @@
 
             <!-- Pillar 2: Clinical & Scientific Equipment -->
             <section class="card card-standard">
-                <div class="card-region">Hampton Roads / VISN 6 & Direct Federal</div>
                 <h3>Clinical, Diagnostic & Scientific Supply</h3>
                 <p>Targeted sourcing and authorized fulfillment of clinical medical apparatus, diagnostic instrumentation, and environmental field sampling gear for VA Medical Centers, DHA, and federal labs.</p>
                 <ul>
@@ -554,7 +578,6 @@
 
             <!-- Pillar 3: Enterprise IT & COTS Hardware -->
             <section class="card card-standard">
-                <div class="card-region">Norfolk / Hampton Roads Defense Corridor</div>
                 <h3>Enterprise IT & COTS Infrastructure</h3>
                 <p>Reliable logistics and value-added procurement of commercial-off-the-shelf (COTS) compute, network, and ruggedized field hardware for DOD, Navy, USCG, and civil agencies.</p>
                 <ul>
@@ -663,10 +686,6 @@
                         <tr>
                             <td>Headquarters:</td>
                             <td>Chesapeake / Hampton Roads, VA</td>
-                        </tr>
-                        <tr>
-                            <td>Service Regions:</td>
-                            <td>Western & Northeastern U.S. (Environmental) | Norfolk / Mid-Atlantic (Supply)</td>
                         </tr>
                         <tr>
                             <td>Payment Vehicles:</td>
